@@ -1,0 +1,1 @@
+The Generic Assembler allows the assembling of MIPS-like assembly into a string representation of its binary or hexadecimal form.
